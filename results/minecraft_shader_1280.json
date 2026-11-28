@@ -1,0 +1,117 @@
+{
+  "model": "yolo26n.pt",
+  "split": "test",
+  "num_images": 15,
+  "metric": "recall, same class, IoU>=0.5, default conf (0.25), imgsz=1280",
+  "groups": {
+    "people": {
+      "recall": 0.0,
+      "found": 0,
+      "labeled": 24
+    },
+    "animals": {
+      "recall": 0.0,
+      "found": 0,
+      "labeled": 85
+    }
+  },
+  "per_class": {
+    "person": {
+      "recall": 0.0,
+      "found": 0,
+      "labeled": 24
+    },
+    "horse": {
+      "recall": 0.0,
+      "found": 0,
+      "labeled": 10
+    },
+    "cow": {
+      "recall": 0.0,
+      "found": 0,
+      "labeled": 32
+    },
+    "sheep": {
+      "recall": 0.0,
+      "found": 0,
+      "labeled": 43
+    }
+  },
+  "per_image": [
+    {
+      "file": "minecraft_01_shader.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "minecraft_02_shader.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "minecraft_03_shader.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "minecraft_04_shader.png",
+      "labeled": 3,
+      "found": 0
+    },
+    {
+      "file": "minecraft_05_shader.png",
+      "labeled": 2,
+      "found": 0
+    },
+    {
+      "file": "minecraft_06_shader.png",
+      "labeled": 3,
+      "found": 0
+    },
+    {
+      "file": "minecraft_07_shader.png",
+      "labeled": 2,
+      "found": 0
+    },
+    {
+      "file": "minecraft_08_shader.png",
+      "labeled": 2,
+      "found": 0
+    },
+    {
+      "file": "minecraft_09_shader.png",
+      "labeled": 21,
+      "found": 0
+    },
+    {
+      "file": "minecraft_10_shader.png",
+      "labeled": 13,
+      "found": 0
+    },
+    {
+      "file": "minecraft_11_shader.png",
+      "labeled": 15,
+      "found": 0
+    },
+    {
+      "file": "minecraft_12_shader.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "minecraft_13_shader.png",
+      "labeled": 7,
+      "found": 0
+    },
+    {
+      "file": "minecraft_14_shader.png",
+      "labeled": 36,
+      "found": 0
+    },
+    {
+      "file": "minecraft_15_shader.png",
+      "labeled": 1,
+      "found": 0
+    }
+  ]
+}
