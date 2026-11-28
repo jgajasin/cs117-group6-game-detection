@@ -1,0 +1,117 @@
+{
+  "model": "yolo26n.pt",
+  "split": "val",
+  "num_images": 15,
+  "metric": "recall, same class, IoU>=0.5, default conf (0.25), imgsz=640",
+  "groups": {
+    "people": {
+      "recall": 0.2174,
+      "found": 5,
+      "labeled": 23
+    },
+    "animals": {
+      "recall": null,
+      "found": 0,
+      "labeled": 0
+    }
+  },
+  "per_class": {
+    "person": {
+      "recall": 0.2174,
+      "found": 5,
+      "labeled": 23
+    },
+    "horse": {
+      "recall": null,
+      "found": 0,
+      "labeled": 0
+    },
+    "cow": {
+      "recall": null,
+      "found": 0,
+      "labeled": 0
+    },
+    "sheep": {
+      "recall": null,
+      "found": 0,
+      "labeled": 0
+    }
+  },
+  "per_image": [
+    {
+      "file": "fortnite_01.png",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "fortnite_02.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "fortnite_03.png",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "fortnite_04.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "fortnite_05.png",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "fortnite_06.png",
+      "labeled": 2,
+      "found": 0
+    },
+    {
+      "file": "fortnite_07.png",
+      "labeled": 2,
+      "found": 0
+    },
+    {
+      "file": "fortnite_08.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "fortnite_09.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "fortnite_10.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "fortnite_11.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "fortnite_12.png",
+      "labeled": 3,
+      "found": 0
+    },
+    {
+      "file": "fortnite_13.png",
+      "labeled": 3,
+      "found": 0
+    },
+    {
+      "file": "fortnite_14.png",
+      "labeled": 2,
+      "found": 1
+    },
+    {
+      "file": "fortnite_15.png",
+      "labeled": 2,
+      "found": 1
+    }
+  ]
+}

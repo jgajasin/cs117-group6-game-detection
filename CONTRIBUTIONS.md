@@ -23,5 +23,9 @@
 - Completed the project blockers and mitigation sections (4a and 4b).
 - Completed the AI-use disclosure and AI mistake sections (6a and 6b).
 - Compiled the team's contributions in `CONTRIBUTIONS.md`.
+- Captured 15 Fortnite (Battle Royale) screenshots from match replays with the HUD hidden, covering close, medium, far and group shots of human-looking characters.
+- Hand-labeled them in CVAT (23 people; Battle Royale has no horses, cows or sheep) and exported COCO labels to `data/games/fortnite/`, with `fortnite_manifest.csv` mapping each file to its original screenshot (commit 191ee39).
+- Ran YOLO26n on Fortnite at 640 and 1280 in Google Colab (T4 GPU): people recall 0.217 (5/23) at 640 and 0.478 (11/23) at 1280, saved to `results/fortnite_640.json` and `results/fortnite_1280.json`.
+- Added Fortnite to `make_results.py` so it appears in the results table and the recall-vs-realism plot.
 
 **Evidence:** The commit adding this file to the repository. The completed check-in presentation contains the corresponding slide answers.
