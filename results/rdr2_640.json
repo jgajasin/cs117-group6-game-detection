@@ -1,0 +1,142 @@
+{
+  "model": "yolo26n.pt",
+  "split": "val",
+  "num_images": 20,
+  "metric": "recall, same class, IoU>=0.5, default conf (0.25), imgsz=640",
+  "groups": {
+    "people": {
+      "recall": 0.7561,
+      "found": 31,
+      "labeled": 41
+    },
+    "animals": {
+      "recall": 0.3022,
+      "found": 42,
+      "labeled": 139
+    }
+  },
+  "per_class": {
+    "person": {
+      "recall": 0.7561,
+      "found": 31,
+      "labeled": 41
+    },
+    "horse": {
+      "recall": 0.28,
+      "found": 14,
+      "labeled": 50
+    },
+    "cow": {
+      "recall": 0.4,
+      "found": 16,
+      "labeled": 40
+    },
+    "sheep": {
+      "recall": 0.2449,
+      "found": 12,
+      "labeled": 49
+    }
+  },
+  "per_image": [
+    {
+      "file": "rdr2_01.jpg",
+      "labeled": 7,
+      "found": 4
+    },
+    {
+      "file": "rdr2_02.jpg",
+      "labeled": 6,
+      "found": 1
+    },
+    {
+      "file": "rdr2_03.jpg",
+      "labeled": 8,
+      "found": 1
+    },
+    {
+      "file": "rdr2_04.jpg",
+      "labeled": 9,
+      "found": 8
+    },
+    {
+      "file": "rdr2_05.jpg",
+      "labeled": 6,
+      "found": 2
+    },
+    {
+      "file": "rdr2_06.jpg",
+      "labeled": 12,
+      "found": 5
+    },
+    {
+      "file": "rdr2_07.jpg",
+      "labeled": 14,
+      "found": 2
+    },
+    {
+      "file": "rdr2_08.jpg",
+      "labeled": 5,
+      "found": 3
+    },
+    {
+      "file": "rdr2_09.jpg",
+      "labeled": 29,
+      "found": 6
+    },
+    {
+      "file": "rdr2_10.jpg",
+      "labeled": 16,
+      "found": 5
+    },
+    {
+      "file": "rdr2_11.jpg",
+      "labeled": 12,
+      "found": 5
+    },
+    {
+      "file": "rdr2_12.jpg",
+      "labeled": 5,
+      "found": 3
+    },
+    {
+      "file": "rdr2_13.jpg",
+      "labeled": 7,
+      "found": 5
+    },
+    {
+      "file": "rdr2_14.jpg",
+      "labeled": 5,
+      "found": 3
+    },
+    {
+      "file": "rdr2_15.jpg",
+      "labeled": 7,
+      "found": 5
+    },
+    {
+      "file": "rdr2_16.jpg",
+      "labeled": 7,
+      "found": 5
+    },
+    {
+      "file": "rdr2_17.jpg",
+      "labeled": 9,
+      "found": 4
+    },
+    {
+      "file": "rdr2_18.jpg",
+      "labeled": 2,
+      "found": 2
+    },
+    {
+      "file": "rdr2_19.jpg",
+      "labeled": 10,
+      "found": 2
+    },
+    {
+      "file": "rdr2_20.jpg",
+      "labeled": 4,
+      "found": 2
+    }
+  ]
+}

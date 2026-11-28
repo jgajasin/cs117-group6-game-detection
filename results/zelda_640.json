@@ -1,0 +1,152 @@
+{
+  "model": "yolo26n.pt",
+  "split": "val",
+  "num_images": 22,
+  "metric": "recall, same class, IoU>=0.5, default conf (0.25), imgsz=640",
+  "groups": {
+    "people": {
+      "recall": 0.5,
+      "found": 28,
+      "labeled": 56
+    },
+    "animals": {
+      "recall": 0.1856,
+      "found": 18,
+      "labeled": 97
+    }
+  },
+  "per_class": {
+    "person": {
+      "recall": 0.5,
+      "found": 28,
+      "labeled": 56
+    },
+    "horse": {
+      "recall": 0.1111,
+      "found": 3,
+      "labeled": 27
+    },
+    "cow": {
+      "recall": 0.5769,
+      "found": 15,
+      "labeled": 26
+    },
+    "sheep": {
+      "recall": 0.0,
+      "found": 0,
+      "labeled": 44
+    }
+  },
+  "per_image": [
+    {
+      "file": "zelda_01.jpg",
+      "labeled": 5,
+      "found": 5
+    },
+    {
+      "file": "zelda_02.jpg",
+      "labeled": 8,
+      "found": 2
+    },
+    {
+      "file": "zelda_03.jpg",
+      "labeled": 6,
+      "found": 0
+    },
+    {
+      "file": "zelda_04.jpg",
+      "labeled": 5,
+      "found": 4
+    },
+    {
+      "file": "zelda_05.jpg",
+      "labeled": 11,
+      "found": 7
+    },
+    {
+      "file": "zelda_06.jpg",
+      "labeled": 9,
+      "found": 3
+    },
+    {
+      "file": "zelda_07.jpg",
+      "labeled": 9,
+      "found": 3
+    },
+    {
+      "file": "zelda_08.jpg",
+      "labeled": 5,
+      "found": 2
+    },
+    {
+      "file": "zelda_09.jpg",
+      "labeled": 4,
+      "found": 0
+    },
+    {
+      "file": "zelda_10.jpg",
+      "labeled": 11,
+      "found": 4
+    },
+    {
+      "file": "zelda_11.jpg",
+      "labeled": 5,
+      "found": 3
+    },
+    {
+      "file": "zelda_12.jpg",
+      "labeled": 3,
+      "found": 2
+    },
+    {
+      "file": "zelda_13.jpg",
+      "labeled": 5,
+      "found": 0
+    },
+    {
+      "file": "zelda_14.jpg",
+      "labeled": 7,
+      "found": 3
+    },
+    {
+      "file": "zelda_15.jpg",
+      "labeled": 2,
+      "found": 2
+    },
+    {
+      "file": "zelda_16.jpg",
+      "labeled": 4,
+      "found": 0
+    },
+    {
+      "file": "zelda_17.jpg",
+      "labeled": 3,
+      "found": 1
+    },
+    {
+      "file": "zelda_18.jpg",
+      "labeled": 14,
+      "found": 2
+    },
+    {
+      "file": "zelda_19.jpg",
+      "labeled": 14,
+      "found": 2
+    },
+    {
+      "file": "zelda_20.jpg",
+      "labeled": 12,
+      "found": 1
+    },
+    {
+      "file": "zelda_21.jpg",
+      "labeled": 5,
+      "found": 0
+    },
+    {
+      "file": "zelda_22.jpg",
+      "labeled": 6,
+      "found": 0
+    }
+  ]
+}
