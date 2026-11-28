@@ -1,0 +1,117 @@
+{
+  "model": "yolo26n.pt",
+  "split": "test",
+  "num_images": 15,
+  "metric": "recall, same class, IoU>=0.5, default conf (0.25), imgsz=640",
+  "groups": {
+    "people": {
+      "recall": 0.2188,
+      "found": 7,
+      "labeled": 32
+    },
+    "animals": {
+      "recall": 0.3333,
+      "found": 3,
+      "labeled": 9
+    }
+  },
+  "per_class": {
+    "person": {
+      "recall": 0.2188,
+      "found": 7,
+      "labeled": 32
+    },
+    "horse": {
+      "recall": 0.3333,
+      "found": 2,
+      "labeled": 6
+    },
+    "cow": {
+      "recall": 0.3333,
+      "found": 1,
+      "labeled": 3
+    },
+    "sheep": {
+      "recall": null,
+      "found": 0,
+      "labeled": 0
+    }
+  },
+  "per_image": [
+    {
+      "file": "skyrim_01.jpg",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "skyrim_02.jpg",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "skyrim_03.png",
+      "labeled": 2,
+      "found": 1
+    },
+    {
+      "file": "skyrim_04.png",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "skyrim_05.png",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "skyrim_06.png",
+      "labeled": 2,
+      "found": 2
+    },
+    {
+      "file": "skyrim_07.png",
+      "labeled": 4,
+      "found": 1
+    },
+    {
+      "file": "skyrim_08.png",
+      "labeled": 1,
+      "found": 0
+    },
+    {
+      "file": "skyrim_09.png",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "skyrim_10.png",
+      "labeled": 1,
+      "found": 1
+    },
+    {
+      "file": "skyrim_11.png",
+      "labeled": 9,
+      "found": 0
+    },
+    {
+      "file": "skyrim_12.png",
+      "labeled": 4,
+      "found": 0
+    },
+    {
+      "file": "skyrim_13.png",
+      "labeled": 4,
+      "found": 0
+    },
+    {
+      "file": "skyrim_14.png",
+      "labeled": 9,
+      "found": 0
+    },
+    {
+      "file": "skyrim_15.png",
+      "labeled": 0,
+      "found": 0
+    }
+  ]
+}
