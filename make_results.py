@@ -2,9 +2,9 @@
 
 Expected files (made by eval_recall.py, one per image set and size):
     results/baseline_coco_val_640.json      COCO at 640
-    results/coco_1280.json                  COCO at 1280
+    results/baseline_coco_val_1280.json     COCO at 1280
     results/<game>_640.json, results/<game>_1280.json
-        <game> = rdr2, skyrim, zelda, sims, minecraft_vanilla, minecraft_shader
+        <game> = rdr2, skyrim, zelda, sims, fortnite, minecraft_vanilla, minecraft_shader
     ratings.csv   columns: rater,game,rating   (1-5, one row per person per game,
                   game names as above)
 
@@ -17,12 +17,12 @@ Writes:
 import csv, json, os
 from collections import defaultdict
 
-GAMES = ["rdr2", "skyrim", "zelda", "sims", "minecraft_vanilla", "minecraft_shader"]
+GAMES = ["rdr2", "skyrim", "zelda", "sims", "fortnite", "minecraft_vanilla", "minecraft_shader"]
 NAMES = {"coco": "COCO real photos (baseline)", "rdr2": "RDR2", "skyrim": "Skyrim",
-         "zelda": "Zelda: TOTK", "sims": "The Sims 4", "minecraft_vanilla": "Minecraft, shaders off",
+         "zelda": "Zelda: TOTK", "sims": "The Sims 4", "fortnite": "Fortnite", "minecraft_vanilla": "Minecraft, shaders off",
          "minecraft_shader": "Minecraft, shaders on"}
 SHORT = {"minecraft_vanilla": "Minecraft\n(shaders off)", "minecraft_shader": "Minecraft\n(shaders on)",
-         "zelda": "Zelda", "sims": "Sims 4", "rdr2": "RDR2", "skyrim": "Skyrim"}
+         "zelda": "Zelda", "sims": "Sims 4", "fortnite": "Fortnite", "rdr2": "RDR2", "skyrim": "Skyrim"}
 R = "results"
 
 
