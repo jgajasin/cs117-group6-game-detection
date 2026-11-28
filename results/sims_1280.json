@@ -1,0 +1,152 @@
+{
+  "model": "yolo26n.pt",
+  "split": "val",
+  "num_images": 22,
+  "metric": "recall, same class, IoU>=0.5, default conf (0.25), imgsz=1280",
+  "groups": {
+    "people": {
+      "recall": 0.6905,
+      "found": 29,
+      "labeled": 42
+    },
+    "animals": {
+      "recall": 0.4943,
+      "found": 43,
+      "labeled": 87
+    }
+  },
+  "per_class": {
+    "person": {
+      "recall": 0.6905,
+      "found": 29,
+      "labeled": 42
+    },
+    "horse": {
+      "recall": 0.5357,
+      "found": 15,
+      "labeled": 28
+    },
+    "cow": {
+      "recall": 0.5926,
+      "found": 16,
+      "labeled": 27
+    },
+    "sheep": {
+      "recall": 0.375,
+      "found": 12,
+      "labeled": 32
+    }
+  },
+  "per_image": [
+    {
+      "file": "sims_01.jpg",
+      "labeled": 4,
+      "found": 2
+    },
+    {
+      "file": "sims_02.jpg",
+      "labeled": 3,
+      "found": 1
+    },
+    {
+      "file": "sims_03.jpg",
+      "labeled": 7,
+      "found": 0
+    },
+    {
+      "file": "sims_04.jpg",
+      "labeled": 3,
+      "found": 3
+    },
+    {
+      "file": "sims_05.jpg",
+      "labeled": 4,
+      "found": 3
+    },
+    {
+      "file": "sims_06.jpg",
+      "labeled": 5,
+      "found": 1
+    },
+    {
+      "file": "sims_07.jpg",
+      "labeled": 2,
+      "found": 2
+    },
+    {
+      "file": "sims_08.jpg",
+      "labeled": 9,
+      "found": 4
+    },
+    {
+      "file": "sims_09.jpg",
+      "labeled": 10,
+      "found": 6
+    },
+    {
+      "file": "sims_10.jpg",
+      "labeled": 8,
+      "found": 5
+    },
+    {
+      "file": "sims_11.jpg",
+      "labeled": 8,
+      "found": 4
+    },
+    {
+      "file": "sims_12.jpg",
+      "labeled": 10,
+      "found": 1
+    },
+    {
+      "file": "sims_13.jpg",
+      "labeled": 10,
+      "found": 4
+    },
+    {
+      "file": "sims_14.jpg",
+      "labeled": 7,
+      "found": 6
+    },
+    {
+      "file": "sims_15.jpg",
+      "labeled": 2,
+      "found": 2
+    },
+    {
+      "file": "sims_16.jpg",
+      "labeled": 3,
+      "found": 3
+    },
+    {
+      "file": "sims_17.jpg",
+      "labeled": 2,
+      "found": 0
+    },
+    {
+      "file": "sims_18.jpg",
+      "labeled": 8,
+      "found": 7
+    },
+    {
+      "file": "sims_19.jpg",
+      "labeled": 9,
+      "found": 7
+    },
+    {
+      "file": "sims_20.jpg",
+      "labeled": 5,
+      "found": 5
+    },
+    {
+      "file": "sims_21.jpg",
+      "labeled": 5,
+      "found": 3
+    },
+    {
+      "file": "sims_22.jpg",
+      "labeled": 5,
+      "found": 3
+    }
+  ]
+}
