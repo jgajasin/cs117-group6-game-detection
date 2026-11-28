@@ -1,5 +1,24 @@
 # Team Contributions — CS117 Final Project
 
+## Files we wrote or changed
+
+We did not modify any external code. YOLO26n is used unchanged through the Ultralytics package; every file below is ours.
+
+| File | Why |
+|---|---|
+| `make_coco_subset.py` | Builds a fixed, balanced 75-image COCO val2017 subset (seed 117) so the real-photo baseline is reproducible. |
+| `eval_recall.py` | Scores YOLO26n with our metric (same-class recall at IoU ≥ 0.5) per class and per image, at a chosen image size. |
+| `make_results.py` | Turns the results files and realism ratings into the results table and the recall-vs-realism plot. |
+| `data/coco_subset/image_ids.txt`, `annotations.json` | Records which COCO images and labels the baseline uses. |
+| `data/games/<game>/images/` | Our game screenshots (RDR2, Skyrim, Zelda, Sims 4, Fortnite, Minecraft with and without shaders), the test inputs. |
+| `data/games/<game>/annotations.json` | Our hand-drawn CVAT labels for people, horses, cows and sheep, the ground truth for scoring. |
+| `data/games/<game>/*manifest.csv` | Maps each renamed screenshot to its original file so the selection can be traced. |
+| `results/<set>_640.json`, `results/<set>_1280.json` | YOLO26n recall for each image set at the default size and at our 1280 method. |
+| `results/results_table.md/.csv`, `results/recall_vs_realism.png` | The final numbers and figure used in the presentation. |
+| `ratings.csv` | Each teammate's 1–5 realism rating per game, the x-axis of the main plot. |
+| `README.md` | Explains the project, the repo layout, the labeling rules and how to reproduce the results. |
+| `CONTRIBUTIONS.md` | Who did what, and this list of files. |
+
 ## Tim Arafeh
 - Ran the COCO baseline in Google Colab using a T4 GPU.
 - Built a 75-image COCO val2017 subset and evaluated YOLO26n, obtaining recall of 0.588 for people and 0.667 for animals.
