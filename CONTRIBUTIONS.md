@@ -11,8 +11,11 @@
 - Set up the team's GitHub repository and organized baseline files into `results/` and `data/coco_subset/`.
 - Provided Tim with the COCO subset and evaluation scripts drafted with Claude.
 - Planned screenshot collection and prepared the check-in's question, scope, and results-table sections.
+- Captured screenshots for Zelda: Tears of the Kingdom and Red Dead Redemption 2, with the HUD turned off and scenes chosen to include people, horses, cows, and sheep at close and far distances (22 Zelda and 20 RDR2 images, selected with help from Claude).
+- Hand-labeled both games in CVAT (153 objects for Zelda, 180 for RDR2) and exported them in COCO format to `data/games/zelda/` and `data/games/rdr2/`.
+- Ran YOLO26n on both games at the default image size (640) and at 1280 in Google Colab, and uploaded the four results files to `results/`.
 
-**Evidence:** [Commit a2e6875](https://github.com/jgajasin/cs117-group6-game-detection/commit/a2e687551c630f09f8494277f9f956bc6ac08643)
+**Evidence:** [Commit 2f7e1a9](https://github.com/jgajasin/cs117-group6-game-detection/commit/2f7e1a9) (Zelda and RDR2 images + labels), [Commit 6060759](https://github.com/jgajasin/cs117-group6-game-detection/commit/6060759) (Zelda and RDR2 results), [Commit a2e6875](https://github.com/jgajasin/cs117-group6-game-detection/commit/a2e687551c630f09f8494277f9f956bc6ac08643) (repo setup)
 
 ## Ali
 - Completed the project blockers and mitigation sections (4a and 4b).
