@@ -19,7 +19,7 @@ We did not modify any external code. YOLO26n is used unchanged through the Ultra
 | `ratings.csv` | Each teammate's 1–5 realism rating per game, the x-axis of the main plot. |
 | `README.md` | Explains the project, the repo layout, the labeling rules and how to reproduce the results. |
 | `CONTRIBUTIONS.md` | Who did what, and this list of files. |
-| `make_failure_images.py` | Makes the failure-example images for the presentation, so slide 5's examples can be reproduced. |
+| `make_failure_images.py` | Makes the failure-example images for the presentation, so the "Where it fails" examples can be reproduced. |
 
 ## Tim Arafeh
 - Ran the COCO baseline in Google Colab using a T4 GPU.
