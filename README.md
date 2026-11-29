@@ -16,10 +16,11 @@ We look at how well an off-the-shelf detector, Ultralytics YOLO26n (pretrained a
 |---|---|---|
 | `make_coco_subset.py` | Picks a 75-image COCO val2017 subset (40 people-only + 35 with horses/cows/sheep, seed 117) and downloads it | Ours |
 | `eval_recall.py` | Runs YOLO26n on a folder of images and scores recall against COCO-format labels | Ours |
-| `make_results.py` | Builds the results table and the recall-vs-realism plot from `results/` and `ratings.csv` | Ours |
+| `make_results.py` | Builds the results table and both plots (recall vs. realism, and 640 vs. 1280) from `results/` and `ratings.csv` | Ours |
+| `make_failure_images.py` | Draws YOLO26n's predictions over our labels for the failure examples on the slides | Ours |
 | `data/coco_subset/` | Subset image IDs and COCO labels (images are downloaded by the script) | COCO labels |
 | `data/games/<game>/` | `images/`, our hand-drawn CVAT labels (`annotations.json`), and a manifest mapping files to original screenshots where available | Ours |
-| `results/` | One JSON per image set and size (`<set>_640.json`, `<set>_1280.json`), plus the generated table and plot | Ours |
+| `results/` | One JSON per image set and size (`<set>_640.json`, `<set>_1280.json`), plus the generated table, plots, and failure examples (`results/failures/`) | Ours |
 | `ratings.csv` | Realism ratings, 1–5, one row per teammate per game (`rater,game,rating`) | Ours |
 
 The only external code used is the Ultralytics package: the pretrained `yolo26n.pt` weights and its prediction call. The three scripts were drafted with Claude and checked by the team (see CONTRIBUTIONS.md).
