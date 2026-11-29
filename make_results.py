@@ -80,12 +80,15 @@ def main():
     open(f"{R}/results_table.md", "w").write("\n".join(md) + "\n")
     print("\n".join(md))
 
-    # plot: recall vs average realism, sized for a 16:9 slide (all text >= 18 pt)
+    # plots are drawn at the size they appear on the slide (10 x 4.3 in, the space
+    # between the headline and the takeaway), so 18-20 pt here is 18-20 pt on the slide
+    FIGSIZE = (10, 4.3)
+    # plot: recall vs average realism
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     plt.rcParams.update({"font.size": 20})
-    fig, ax = plt.subplots(figsize=(13.33, 7.5))
+    fig, ax = plt.subplots(figsize=FIGSIZE)
     coco = results_for("coco", 640)
     rated = sorted((avg[g], g) for g in GAMES if g in avg and results_for(g, 640))
     # people drawn on top (zorder) so a point is not hidden when both lines sit at the same value
@@ -103,15 +106,21 @@ def main():
     ticks = {}
     for x, g in rated:
         ticks.setdefault(round(x, 2), []).append(SHORT[g])
+    for x, n in ticks.items():  # both Minecraft versions on one tick: one short label
+        if "Minecraft\n(shaders off)" in n and "Minecraft\n(shaders on)" in n:
+            n.remove("Minecraft\n(shaders on)")
+            n[n.index("Minecraft\n(shaders off)")] = "Minecraft\n(both)"
     ax.set_xticks(list(ticks))
     ax.set_xticklabels([f"{x:g}\n" + "\n".join(n) for x, n in ticks.items()], fontsize=18)
-    ax.set_xlabel("Average realism rating (1 = least realistic, 5 = most)", fontsize=20)
-    ax.set_ylabel("Recall (IoU ≥ 0.5, same class)", fontsize=20)
+    ax.set_xlabel("Average realism rating (1 = least, 5 = most realistic)", fontsize=18)
+    ax.set_ylabel("Recall", fontsize=18)
     ax.tick_params(axis="y", labelsize=18)
     ax.set_xlim(0.5, 5.5)
-    ax.set_ylim(0, 1)
+    ax.set_ylim(0, 1.25)
+    ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
     # no title: the slide headline states the finding
-    ax.legend(fontsize=18, loc="lower left", bbox_to_anchor=(0, 1.01), ncol=2, frameon=False)
+    ax.legend(fontsize=18, loc="upper left", ncol=2, frameon=False,
+              handlelength=1.5, columnspacing=1.0, borderaxespad=0.1)
     ax.grid(alpha=0.3)
     for side in ("top", "right"):
         ax.spines[side].set_visible(False)
@@ -126,7 +135,7 @@ def main():
     order = [s for s in order if results_for(s, 640) and results_for(s, 1280)]
     label = {"coco": "COCO (real)"}
     names = [label.get(s, SHORT.get(s, s).replace("\n", " ")) for s in order]
-    fig, axes = plt.subplots(1, 2, figsize=(13.33, 7.5), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=FIGSIZE, sharey=True)
     h = 0.38
     for ax, group in zip(axes, ("people", "animals")):
         for i, s in enumerate(order):
@@ -140,20 +149,24 @@ def main():
                     if size == 640:
                         ax.text(0.02, i, "none labeled", va="center", fontsize=18, color="#666666")
                     continue
-                ax.barh(i + off, y, height=h, color=shade,
-                        label=f"{size}" if i == 0 else None)
-        ax.set_title(group.capitalize(), fontsize=20)
+                ax.barh(i + off, y, height=h, color=shade)
+        ax.set_title(group.capitalize(), fontsize=18)
         ax.set_xlim(0, 1)
-        ax.set_xlabel("Recall", fontsize=20)
+        ax.set_xlabel("Recall", fontsize=18)
         ax.tick_params(labelsize=18)
         ax.grid(axis="x", alpha=0.3)
-        ax.legend(title="Image size", fontsize=18, title_fontsize=18, loc="lower right", frameon=False)
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
     axes[0].set_yticks(range(len(order)))
     axes[0].set_yticklabels(names, fontsize=18)
     axes[0].invert_yaxis()
-    fig.tight_layout()
+    # one shared key above both panels: light = 640, dark = 1280
+    from matplotlib.patches import Patch
+    fig.legend(handles=[Patch(color="#b9b9b9", label="light = 640 px"),
+                        Patch(color="#555555", label="dark = 1280 px")],
+               loc="upper center", ncol=2, fontsize=18, frameon=False,
+               bbox_to_anchor=(0.6, 1.0), handlelength=1.2)
+    fig.tight_layout(rect=(0, 0, 1, 0.9))
     fig.savefig(f"{R}/recall_640_vs_1280.png", dpi=150)
     print(f"saved {R}/recall_640_vs_1280.png")
 

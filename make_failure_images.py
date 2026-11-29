@@ -20,11 +20,12 @@ import argparse, json, os
 
 from eval_recall import CLASSES, iou, match
 
-# (game folder, file, crop box x1, y1, x2, y2 in pixels, label font size)
+# (game folder, file, crop box x1, y1, x2, y2 in pixels, label font size in pixels;
+#  sized so labels are about 18 pt when each crop is placed ~4.3 in wide on the slide)
 EXAMPLES = [
-    ("zelda", "zelda_09.jpg", (330, 90, 1080, 590), 40),
-    ("rdr2", "rdr2_07.jpg", (240, 170, 1800, 1080), 52),
-    ("sims", "sims_10.jpg", (280, 120, 1660, 1000), 52),
+    ("zelda", "zelda_09.jpg", (330, 90, 1080, 590), 46),
+    ("rdr2", "rdr2_07.jpg", (240, 170, 1800, 1080), 92),
+    ("sims", "sims_10.jpg", (280, 120, 1660, 1000), 82),
 ]
 GREEN, RED, YELLOW = (40, 200, 60), (230, 30, 30), (255, 210, 0)
 
@@ -63,7 +64,7 @@ def main():
         img = Image.open(path).convert("RGB")
         draw = ImageDraw.Draw(img)
         font = ImageFont.truetype(font_path, font_size)
-        width = 6 if font_size < 50 else 7
+        width = max(6, font_size // 9)
         for (cls, box), ok in zip(gts, found):
             draw.rectangle(box, outline=GREEN if ok else RED, width=width)
         for cls, conf, box in all_preds:
