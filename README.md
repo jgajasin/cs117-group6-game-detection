@@ -38,6 +38,8 @@ The only external code used is the Ultralytics package: the pretrained `yolo26n.
 | Minecraft, shaders off | 15 | 108 |
 | Minecraft, shaders on (same scenes) | 15 | 109 |
 
+All game screenshots were captured by us from our own play (Fortnite from match replays), with the HUD hidden, and labeled by hand in CVAT.
+
 ## Labeling rules
 
 - Box the visible part of each person, horse, cow and sheep. Include worn or attached items; leave out held objects that stick out (weapons, plates).
