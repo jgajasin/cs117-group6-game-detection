@@ -25,8 +25,16 @@ We did not modify any external code. YOLO26n is used unchanged through the Ultra
 - Ran the COCO baseline in Google Colab using a T4 GPU.
 - Built a 75-image COCO val2017 subset and evaluated YOLO26n, obtaining recall of 0.588 for people and 0.667 for animals.
 - Uploaded evaluation scripts, subset annotations, and baseline results.
+- Captured 15 Skyrim screenshots and 15 Minecraft shot pairs with the HUD hidden; each Minecraft pair is the same frozen frame with shaders off and on.
+- Hand-labeled all of them in CVAT (Skyrim: 32 people, 9 animals; Minecraft: 24 people and 84/85 animals per version) and exported COCO labels to `data/games/skyrim/`, `data/games/minecraft_vanilla/` and `data/games/minecraft_shader/`.
+- Ran YOLO26n on Skyrim and both Minecraft sets at 640 and 1280 in Google Colab and uploaded the six result files to `results/`.
+- Recorded the CVAT labeling and `eval_recall.py` screen recordings for the highlight video.
+- Presented the title, "The question," and "Data and baseline" slides in class.
 
-**Evidence:** [Commit 87a5f5d](https://github.com/jgajasin/cs117-group6-game-detection/commit/87a5f5d85fd0846447fd325499574f2f635af055)
+
+
+
+**Evidence:** [Commit 87a5f5d](https://github.com/jgajasin/cs117-group6-game-detection/commit/87a5f5d85fd0846447fd325499574f2f635af055) (COCO baseline), [Commit f257b99](https://github.com/jgajasin/cs117-group6-game-detection/commit/f257b992f8ca202e4f214ae7c2eac68785fbd9fd) (Skyrim and Minecraft images + labels), [Commit d1bd82f](https://github.com/jgajasin/cs117-group6-game-detection/commit/d1bd82f4e60ab3b2236662552cc06ceb640289f5) (results at 640), [Commit ca06d55](https://github.com/jgajasin/cs117-group6-game-detection/commit/ca06d55d9fc614e82e0e6636704d0084bc8b78d2) (results at 1280)
 
 ## Joanna
 - Set up the team's GitHub repository and organized baseline files into `results/` and `data/coco_subset/`.
