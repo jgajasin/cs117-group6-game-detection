@@ -10,11 +10,11 @@ Then it draws:
 Predictions that touch no labeled object (benches, umbrellas in empty areas)
 are left out to keep the image readable. Each image is cropped to the region
 shown on the slide and saved to results/failures/. The found/missed list for
-each image is printed.
+each image is printed and saved to results/failures/failures_<imgsz>.json.
 
 Usage:
-    python make_failure_images.py                 # the three slide examples
-    python make_failure_images.py --imgsz 1280    # same images at 1280
+    python src/make_failure_images.py                 # the three slide examples
+    python src/make_failure_images.py --imgsz 1280    # same images at 1280
 """
 import argparse, json, os
 
@@ -43,6 +43,8 @@ def main():
     font_path = font_manager.findfont(font_manager.FontProperties(family="DejaVu Sans", weight="bold"))
     model = YOLO(a.model)
     os.makedirs(a.out, exist_ok=True)
+    summary = {"model": a.model, "imgsz": a.imgsz,
+               "metric": "same class, IoU>=0.5, default conf (0.25)", "images": []}
 
     for game, fname, crop, font_size in EXAMPLES:
         coco = json.load(open(f"data/games/{game}/annotations.json"))
@@ -82,6 +84,14 @@ def main():
         for (cls, _), ok in zip(gts, found):
             print(f"    {cls:7s} {'found' if ok else 'missed'}")
         print("    YOLO predicted:", ", ".join(f"{c} {s:.2f}" for c, s, _ in all_preds) or "nothing")
+        summary["images"].append({
+            "file": fname, "image": out, "found": sum(found), "labeled": len(gts),
+            "labels": [{"class": c, "found": bool(ok)} for (c, _), ok in zip(gts, found)],
+            "predictions": [{"class": c, "conf": round(s, 2)} for c, s, _ in all_preds]})
+
+    with open(os.path.join(a.out, f"failures_{a.imgsz}.json"), "w") as fh:
+        json.dump(summary, fh, indent=2)
+    print(f"saved {os.path.join(a.out, f'failures_{a.imgsz}.json')}")
 
 
 if __name__ == "__main__":

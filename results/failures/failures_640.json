@@ -1,0 +1,185 @@
+{
+  "model": "yolo26n.pt",
+  "imgsz": 640,
+  "metric": "same class, IoU>=0.5, default conf (0.25)",
+  "images": [
+    {
+      "file": "zelda_09.jpg",
+      "image": "results/failures/fail_zelda_09_640.jpg",
+      "found": 0,
+      "labeled": 4,
+      "labels": [
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "person",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "cow",
+          "conf": 0.69
+        },
+        {
+          "class": "cow",
+          "conf": 0.49
+        },
+        {
+          "class": "person",
+          "conf": 0.28
+        }
+      ]
+    },
+    {
+      "file": "rdr2_07.jpg",
+      "image": "results/failures/fail_rdr2_07_640.jpg",
+      "found": 2,
+      "labeled": 14,
+      "labels": [
+        {
+          "class": "person",
+          "found": true
+        },
+        {
+          "class": "horse",
+          "found": true
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "horse",
+          "found": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "person",
+          "conf": 0.88
+        },
+        {
+          "class": "horse",
+          "conf": 0.62
+        }
+      ]
+    },
+    {
+      "file": "sims_10.jpg",
+      "image": "results/failures/fail_sims_10_640.jpg",
+      "found": 1,
+      "labeled": 8,
+      "labels": [
+        {
+          "class": "cow",
+          "found": true
+        },
+        {
+          "class": "horse",
+          "found": false
+        },
+        {
+          "class": "horse",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "cow",
+          "conf": 0.76
+        },
+        {
+          "class": "bench",
+          "conf": 0.72
+        },
+        {
+          "class": "cow",
+          "conf": 0.38
+        },
+        {
+          "class": "bench",
+          "conf": 0.38
+        },
+        {
+          "class": "person",
+          "conf": 0.3
+        },
+        {
+          "class": "cow",
+          "conf": 0.27
+        }
+      ]
+    }
+  ]
+}

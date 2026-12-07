@@ -9,7 +9,7 @@ Expected files (made by eval_recall.py, one per image set and size):
                   game names as above)
 
 Usage:
-    python make_results.py
+    python src/make_results.py
 Writes:
     results/results_table.md, results/results_table.csv
     results/recall_vs_realism.png

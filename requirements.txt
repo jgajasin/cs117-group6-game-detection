@@ -1,0 +1,5 @@
+# Pinned to the versions the results were checked with. torch and torchvision are
+# installed by ultralytics; any recent CPU or CUDA build works.
+ultralytics==8.4.215
+matplotlib==3.11.2
+pillow==12.3.0

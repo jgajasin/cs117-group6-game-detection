@@ -7,7 +7,7 @@ annotations (iscrowd=1) are not counted. Reported separately for people and
 animals (horse, cow, sheep pooled), plus per class.
 
 Usage (COCO baseline):
-    python eval_recall.py --images data/coco_subset/images \
+    python src/eval_recall.py --images data/coco_subset/images \
         --ann data/coco_subset/annotations.json \
         --out results/baseline_coco_val.json
 Works the same for game screenshots once they're exported from CVAT as COCO JSON.

@@ -1,0 +1,217 @@
+{
+  "model": "yolo26n.pt",
+  "imgsz": 1280,
+  "metric": "same class, IoU>=0.5, default conf (0.25)",
+  "images": [
+    {
+      "file": "zelda_09.jpg",
+      "image": "results/failures/fail_zelda_09_1280.jpg",
+      "found": 1,
+      "labeled": 4,
+      "labels": [
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "person",
+          "found": true
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "cow",
+          "conf": 0.62
+        },
+        {
+          "class": "person",
+          "conf": 0.47
+        },
+        {
+          "class": "person",
+          "conf": 0.35
+        },
+        {
+          "class": "person",
+          "conf": 0.29
+        },
+        {
+          "class": "cow",
+          "conf": 0.26
+        }
+      ]
+    },
+    {
+      "file": "rdr2_07.jpg",
+      "image": "results/failures/fail_rdr2_07_1280.jpg",
+      "found": 1,
+      "labeled": 14,
+      "labels": [
+        {
+          "class": "person",
+          "found": true
+        },
+        {
+          "class": "horse",
+          "found": false
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "cow",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "horse",
+          "found": false
+        }
+      ],
+      "predictions": [
+        {
+          "class": "person",
+          "conf": 0.89
+        }
+      ]
+    },
+    {
+      "file": "sims_10.jpg",
+      "image": "results/failures/fail_sims_10_1280.jpg",
+      "found": 5,
+      "labeled": 8,
+      "labels": [
+        {
+          "class": "cow",
+          "found": true
+        },
+        {
+          "class": "horse",
+          "found": false
+        },
+        {
+          "class": "horse",
+          "found": true
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": true
+        },
+        {
+          "class": "sheep",
+          "found": true
+        },
+        {
+          "class": "sheep",
+          "found": false
+        },
+        {
+          "class": "sheep",
+          "found": true
+        }
+      ],
+      "predictions": [
+        {
+          "class": "cow",
+          "conf": 0.79
+        },
+        {
+          "class": "cow",
+          "conf": 0.75
+        },
+        {
+          "class": "dog",
+          "conf": 0.69
+        },
+        {
+          "class": "dog",
+          "conf": 0.62
+        },
+        {
+          "class": "dog",
+          "conf": 0.58
+        },
+        {
+          "class": "bench",
+          "conf": 0.56
+        },
+        {
+          "class": "bench",
+          "conf": 0.55
+        },
+        {
+          "class": "sheep",
+          "conf": 0.54
+        },
+        {
+          "class": "horse",
+          "conf": 0.5
+        },
+        {
+          "class": "sheep",
+          "conf": 0.5
+        },
+        {
+          "class": "dog",
+          "conf": 0.48
+        },
+        {
+          "class": "sheep",
+          "conf": 0.32
+        },
+        {
+          "class": "dog",
+          "conf": 0.27
+        }
+      ]
+    }
+  ]
+}

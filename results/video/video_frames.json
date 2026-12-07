@@ -1,0 +1,34 @@
+{
+  "hook_rdr2_vs_minecraft.png": {
+    "rdr2_07 @640": {
+      "found": 2,
+      "labeled": 14
+    },
+    "minecraft_08_vanilla @640": {
+      "found": 0,
+      "labeled": 2
+    }
+  },
+  "sims_640_vs_1280.png": {
+    "sims_10 @640": {
+      "found": 1,
+      "labeled": 8
+    },
+    "sims_10 @1280": {
+      "found": 5,
+      "labeled": 8
+    }
+  },
+  "fail_zelda_09.png": {
+    "zelda_09 @640": {
+      "found": 0,
+      "labeled": 4
+    }
+  },
+  "fail_rdr2_07.png": {
+    "rdr2_07 @640": {
+      "found": 2,
+      "labeled": 14
+    }
+  }
+}

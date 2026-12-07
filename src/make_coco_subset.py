@@ -5,7 +5,7 @@ downloads them, and writes a COCO-format annotation file with just those images
 (and just those 4 classes) for the eval script.
 
 Usage:
-    python make_coco_subset.py --n-person 40 --n-animal 35 --seed 117
+    python src/make_coco_subset.py --n-person 40 --n-animal 35 --seed 117
 Outputs:
     data/coco_subset/images/*.jpg
     data/coco_subset/annotations.json   (COCO format, 4 classes only)
